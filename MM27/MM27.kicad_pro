@@ -676,7 +676,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 3,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -717,7 +717,7 @@
         "uuid": "07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
       }
     ],
-    "used_designators": "#PWR8-15,#PWR18-27,#PWR29-32,Adafruit_LIS3MDL1,C3-6,C22-29,J3-4,LED6-9,LSM6DSOX1,MCU1,Q2-5,Q11-14,R7-10,R26-37,U5",
+    "used_designators": "#PWR3-4,#PWR8-27,#PWR29-62,Adafruit_LIS3MDL1,C3-19,C22-31,D1-4,J3-10,L1-2,LED6-9,LSM6DSOX1,MCU1,Q2-6,Q11-14,R1-5,R7-22,R26-38,SW1-2,TH1-2,U2-5",
     "variants": []
   },
   "sheets": [
