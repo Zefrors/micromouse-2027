@@ -560,8 +560,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "lowpower",
@@ -717,7 +717,7 @@
         "uuid": "07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
       }
     ],
-    "used_designators": "#PWR8-16,#PWR18-27,#PWR29-33,Adafruit_LIS3MDL1,C3-6,C22-31,J3-4,LED6-10,LSM6DSOX1,MCU1,Q2-6,Q11-15,R2,R7-11,R26-40,U5",
+    "used_designators": "#PWR8-27,#PWR29-33,MCU1,Adafruit_LIS3MDL1,Q2-6,Q11-15,C3-6,C22-31,LED6-10,J3-4,LSM6DSOX1,R2,R7-11,R26-40,U5,AdafruitBluefruitLESPIFriend\\-Bluetooth®LowEnergy1",
     "variants": []
   },
   "sheets": [

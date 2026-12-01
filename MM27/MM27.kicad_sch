@@ -2530,6 +2530,244 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MM27_Custom_sym:Adafruit_Bluefruit_LE_SPI_Friend_-_Bluetooth®_Low_Energy"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "AdafruitBluefruitLESPIFriend-Bluetooth®LowEnergy"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Adafruit_Bluefruit_LE_SPI_Friend_-_Bluetooth®_Low_Energy_0_1"
+				(rectangle
+					(start -5.08 -1.27)
+					(end 5.08 -16.51)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Adafruit_Bluefruit_LE_SPI_Friend_-_Bluetooth®_Low_Energy_1_1"
+				(pin power_in line
+					(at -7.62 -3.81 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -8.89 0)
+					(length 2.54)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -11.43 0)
+					(length 2.54)
+					(name "DFU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -13.97 0)
+					(length 2.54)
+					(name "IRQ"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -3.81 180)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -6.35 180)
+					(length 2.54)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 -8.89 180)
+					(length 2.54)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -11.43 180)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MM27_Custom_sym:Adafruit_LIS3MDL"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7766,6 +8004,18 @@
 		(uuid "24d74cde-2bca-4991-8180-6959fb4e6db1")
 	)
 	(rectangle
+		(start 354.33 67.31)
+		(end 406.4 96.52)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2d00ae20-f671-4654-8fd7-7ba2167677d5")
+	)
+	(rectangle
 		(start 262.89 215.9)
 		(end 375.92 287.02)
 		(stroke
@@ -7848,6 +8098,16 @@
 			(type none)
 		)
 		(uuid "ed8ac5c6-6f97-4019-86a6-da069aa3cfbc")
+	)
+	(text "Bluetooth"
+		(exclude_from_sim no)
+		(at 359.41 69.596 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4a7ffd99-b652-4b44-a0cc-88915794a532")
 	)
 	(text "IR Circuit 5\n"
 		(exclude_from_sim no)
@@ -8342,6 +8602,10 @@
 	(no_connect
 		(at 300.99 34.29)
 		(uuid "be589add-4ffd-4197-9dd1-4ad8adb07962")
+	)
+	(no_connect
+		(at 373.38 86.36)
+		(uuid "effe3204-f86b-4765-a520-bc3ff84a584d")
 	)
 	(wire
 		(pts
@@ -12491,6 +12755,164 @@
 			(project "MM27"
 				(path "/07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 373.38 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0288977f-9967-4281-9bf7-e418d425fff5")
+		(property "Reference" "#PWR016"
+			(at 377.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 369.57 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 373.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "181d81fd-69de-4892-aedf-8c0510fb9259")
+		)
+		(instances
+			(project "MM27"
+				(path "/07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 373.38 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0737427c-38c9-4e2a-bb86-76a0fbaed3f8")
+		(property "Reference" "#PWR017"
+			(at 367.03 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 369.57 81.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 373.38 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef98dacf-881c-420d-b167-53517b78b875")
+		)
+		(instances
+			(project "MM27"
+				(path "/07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -17969,6 +18391,107 @@
 			(project "MM27"
 				(path "/07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MM27_Custom_sym:Adafruit_Bluefruit_LE_SPI_Friend_-_Bluetooth®_Low_Energy")
+		(at 381 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0370bee-f437-4a64-8d46-b837e85f432f")
+		(property "Reference" "AdafruitBluefruitLESPIFriend-Bluetooth®LowEnergy1"
+			(at 381 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 381 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical"
+			(at 381 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 381 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "eb184a42-c024-40d8-ba2b-033948b11ccd")
+		)
+		(pin "1"
+			(uuid "96f5ddb1-9a0c-485e-b3ba-81dd18a762f9")
+		)
+		(pin "2"
+			(uuid "854f60a5-7bc5-4d24-b03e-a8d4303b0791")
+		)
+		(pin "3"
+			(uuid "90424df1-63a9-49d3-af1d-a9770af90442")
+		)
+		(pin "4"
+			(uuid "1f5f6b0d-2062-4769-87a5-8fbd8716e39e")
+		)
+		(pin "6"
+			(uuid "4e5d7a1e-2385-4bf2-b6c7-d57b7d4d0e8d")
+		)
+		(pin "9"
+			(uuid "0316a32f-2db3-47ee-b317-704ca7d7c6fb")
+		)
+		(pin "7"
+			(uuid "fe265470-2d8f-4bd8-883e-9be95722001b")
+		)
+		(pin "8"
+			(uuid "5c675df5-e5f5-49c7-be58-23019be1cfa0")
+		)
+		(instances
+			(project "MM27"
+				(path "/07f1f5e1-a54a-423a-8647-30e8f6ea2cd4"
+					(reference "AdafruitBluefruitLESPIFriend-Bluetooth®LowEnergy1")
 					(unit 1)
 				)
 			)
